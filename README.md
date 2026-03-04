@@ -1,5 +1,10 @@
 # MiniScript
 
+> [!TIP]
+> This is a Unity UPM branch of MiniScript. Install via the following git URL:
+> 
+> `https://github.com/ashtonmeuser/miniscript.git?path=/MiniScript-cs#upm`
+
 This project contains the source code of both C# and C++ implementations of the [MiniScript scripting language](http://miniscript.org), version 1.x.
 
 For MiniScript 2.0 (a from-the-ground-up rewrite), see [here](https://github.com/JoeStrout/miniscript2/).
