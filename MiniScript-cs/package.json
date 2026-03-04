@@ -1,0 +1,12 @@
+{
+  "name": "com.joestrout.miniscript",
+  "version": "0.1.0",
+  "displayName": "MiniScript",
+  "description": "C# implementation of the MiniScript scripting language.",
+  "unity": "2022.1",
+  "documentationUrl": "https://miniscript.org",
+  "author": {
+    "name": "Joe Strout",
+    "url": "https://github.com/JoeStrout"
+  }
+}
